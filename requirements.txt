@@ -1,0 +1,31 @@
+# LiveKit Agents SDK and Core Dependencies
+livekit-agents[silero,turn-detector]~=1.2
+livekit-plugins-noise-cancellation>=0.2.0
+
+# LLM Integrations (choose based on your preference)
+livekit-plugins-openai>=1.2.0  # For OpenAI GPT-4V, GPT-4o
+livekit-plugins-anthropic>=1.2.0  # For Claude Sonnet with vision
+livekit-plugins-google>=1.2.0  # For Gemini with realtime video
+
+# STT/TTS Providers
+livekit-plugins-deepgram>=1.2.0  # Speech-to-text
+livekit-plugins-cartesia>=1.2.0  # Text-to-speech
+livekit-plugins-assemblyai>=1.2.0  # Alternative STT
+
+# Environment Management
+python-dotenv~=1.0
+
+# Core dependencies for vision agent
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0  # Image processing
+
+# Optional: For vision_agent_enhanced.py (YOLO integration)
+ultralytics>=8.0.0  # YOLO11 - only needed for vision_agent_enhanced.py
+
+# Optional: For your existing robotics project (not needed for vision agent)
+# Uncomment these if you want to run the enhanced agent with your hardware:
+# pyorbbecsdk>=1.5.0  # Orbbec camera - install separately if needed
+# websockets>=12.0  # WebSocket server/client
+# adafruit-circuitpython-pca9685>=3.4.0  # Servo control
+# adafruit-circuitpython-motor>=3.4.0  # Servo motor library
